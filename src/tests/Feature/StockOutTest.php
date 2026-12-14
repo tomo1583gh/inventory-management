@@ -5,7 +5,7 @@ namespace Tests\Feature;
 use App\Models\Item;
 use App\Models\StockLog;
 use App\Models\User;
-use Illuminate\Foundation\Testing\RefreshDATABASE;
+use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
 class StockOutTest extends TestCase
